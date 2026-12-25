@@ -16,7 +16,7 @@ LANGS = ("ko", "en", "zh")
 VALUE_FILES = ["prices_contract", "prices_spot", "supply_share", "company_results", "china", "demand"]
 GREY = "#9aa0a6"
 C_DRAM, C_NAND, C_V3 = "#2f3e55", "#8d97a8", "#6f86a8"   # products and vintages (not companies)
-SAM, SKH, MIC, CXM, BIW = "#257de0", "#f47230", "#00b894", "#6a4ce2", "#ee7fac"   # one colour per company
+SAM, SKH, MIC, CXM, BIW = "#257de0", "#f47230", "#00b894", "#7a1fa2", "#8a5a00"   # one colour per company
 INK, MUTED, GRID = "#1b1f23", "#5d6068", "#e4e0d6"
 
 

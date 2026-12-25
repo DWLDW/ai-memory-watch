@@ -1,9 +1,9 @@
 
-Palette (light, surface #ffffff, categorical): 3 slots
-  [PASS] Lightness band         all 3 inside L 0.43–0.78
-  [PASS] Chroma floor           all 3 >= 0.1
-  [PASS] CVD separation         worst adjacent #00b894↔#f47230 ΔE 12.6 (deutan) · tritan 31.8
-  [PASS] Normal-vision floor    worst adjacent #00b894↔#f47230 ΔE 28.1 (normal)
+Palette (light, surface #ffffff, categorical): 5 slots
+  [PASS] Lightness band         all 5 inside L 0.43–0.78
+  [PASS] Chroma floor           all 5 >= 0.1
+  [PASS] CVD separation         worst all-pairs #00b894↔#f47230 ΔE 12.6 (deutan) · tritan 9.1
+  [PASS] Normal-vision floor    worst all-pairs #8a5a00↔#f47230 ΔE 21.4 (normal)
   [WARN] Contrast vs surface    below 3:1 — relief required (visible labels or table view): [["#f47230",2.88],["#00b894",2.54]]
 
   → NO CHECK FAILS, but act on each WARN  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)

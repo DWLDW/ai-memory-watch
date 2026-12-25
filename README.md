@@ -54,7 +54,7 @@ Screenshots are made with `python tests/shots.py` (needs Playwright and Chrome; 
 ## Design decisions
 
 - Charts are inline SVG drawn from the same rows as the text, with a hover tooltip, keyboard focus, and a "view as table" fallback that lists the source beside each point. No chart library.
-- One fixed colour per company (Samsung blue, SK hynix orange, Micron aqua, CXMT violet, BIWIN pink) across all charts, checked with the dataviz palette validator (`tests/palette_check.txt`). Hatching, not colour alone, separates forecasts from reported outcomes.
+- One fixed colour per company (Samsung blue, SK hynix orange, Micron aqua, CXMT violet, BIWIN brown) across all charts, all pairs checked for colour-vision deficiency (`tests/palette_check.txt`). Hatching, not colour alone, separates forecasts from reported outcomes.
 - No dual axes. Two measures with different scales are drawn as separate panels.
 - System fonts only, light theme; prints cleanly.
 
