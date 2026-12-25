@@ -1,0 +1,1452 @@
+{
+ "report_date": "2026-12-25",
+ "charts": {
+  "contract_ko": {
+   "points": [
+    {
+     "label": "4Q25 범용 DRAM",
+     "rows": [
+      "PC01"
+     ],
+     "value": 47.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 범용 DRAM",
+     "rows": [
+      "PC05"
+     ],
+     "value": 95.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 NAND",
+     "rows": [
+      "PC11"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 범용 DRAM",
+     "rows": [
+      "PC06"
+     ],
+     "value": 60.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 NAND",
+     "rows": [
+      "PC12"
+     ],
+     "value": 72.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 범용 DRAM",
+     "rows": [
+      "PC07"
+     ],
+     "value": 15.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 NAND",
+     "rows": [
+      "PC13"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 범용 DRAM",
+     "rows": [
+      "PC08"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 NAND",
+     "rows": [
+      "PC15"
+     ],
+     "value": 10.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q27 NAND",
+     "rows": [
+      "PC16"
+     ],
+     "value": -2.5,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "revisions_ko": {
+   "points": [
+    {
+     "label": "26년 1분기 DRAM 1월 5일 전망",
+     "rows": [
+      "PC03"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "26년 1분기 DRAM 2월 2일 상향",
+     "rows": [
+      "PC04"
+     ],
+     "value": 92.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "26년 1분기 DRAM 6월 1일 결과",
+     "rows": [
+      "PC05"
+     ],
+     "value": 95.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "26년 1분기 NAND 1월 5일 전망",
+     "rows": [
+      "PC10"
+     ],
+     "value": 35.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "26년 1분기 NAND 2월 2일 상향",
+     "rows": [
+      "PC11"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "26년 4분기 NAND 9월 30일 전망",
+     "rows": [
+      "PC14"
+     ],
+     "value": 17.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "26년 4분기 NAND 11월 19일 하향",
+     "rows": [
+      "PC15"
+     ],
+     "value": 10.5,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "compound_ko": {
+   "points": [
+    {
+     "label": "4Q25",
+     "rows": [
+      "PC01"
+     ],
+     "value": 1.475,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "1Q26",
+     "rows": [
+      "PC01",
+      "PC05"
+     ],
+     "value": 2.8836250000000003,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "2Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06"
+     ],
+     "value": 4.628218125,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "3Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06",
+      "PC07"
+     ],
+     "value": 5.345591934375,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "4Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06",
+      "PC07",
+      "PC08"
+     ],
+     "value": 6.013790926171875,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    }
+   ]
+  },
+  "spot_ko": {
+   "points": [
+    {
+     "label": "DDR4 1Gx8 3200 평균가(USD) 2026-12-09",
+     "rows": [
+      "PS01"
+     ],
+     "value": 40.7,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 평균가(USD) 2026-12-15",
+     "rows": [
+      "PS02"
+     ],
+     "value": 40.14,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 평균가(USD) 2026-12-16",
+     "rows": [
+      "PS03"
+     ],
+     "value": 39.8,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 평균가(USD) 2026-12-22",
+     "rows": [
+      "PS04"
+     ],
+     "value": 38.56,
+     "kind": "fact"
+    },
+    {
+     "label": "NAND 512Gb TLC 웨이퍼(USD) week ending 2026-12-14",
+     "rows": [
+      "PS05"
+     ],
+     "value": 9.375,
+     "kind": "fact"
+    },
+    {
+     "label": "NAND 512Gb TLC 웨이퍼(USD) week ending 2026-12-21",
+     "rows": [
+      "PS06"
+     ],
+     "value": 9.236,
+     "kind": "fact"
+    }
+   ]
+  },
+  "share_ko": {
+   "points": [
+    {
+     "label": "4Q25 삼성",
+     "rows": [
+      "SH03"
+     ],
+     "value": 36.0,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 SK하이닉스",
+     "rows": [
+      "SH05"
+     ],
+     "value": 32.1,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 마이크론",
+     "rows": [
+      "SH07"
+     ],
+     "value": 22.4,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 기타(내 계산)",
+     "rows": [
+      "SH03",
+      "SH05",
+      "SH07"
+     ],
+     "value": 9.5,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "4Q25 total",
+     "rows": [
+      "SH01"
+     ],
+     "value": 53.58,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 삼성",
+     "rows": [
+      "SH10"
+     ],
+     "value": 38.5,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 SK하이닉스",
+     "rows": [
+      "SH12"
+     ],
+     "value": 28.8,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 마이크론",
+     "rows": [
+      "SH14"
+     ],
+     "value": 22.4,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 기타(내 계산)",
+     "rows": [
+      "SH10",
+      "SH12",
+      "SH14"
+     ],
+     "value": 10.300000000000011,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "1Q26 total",
+     "rows": [
+      "SH08"
+     ],
+     "value": 97.0,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 삼성",
+     "rows": [
+      "SH17"
+     ],
+     "value": 39.4,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 SK하이닉스",
+     "rows": [
+      "SH19"
+     ],
+     "value": 24.9,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 마이크론",
+     "rows": [
+      "SH21"
+     ],
+     "value": 23.3,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 기타(내 계산)",
+     "rows": [
+      "SH17",
+      "SH19",
+      "SH21"
+     ],
+     "value": 12.400000000000006,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "2Q26 total",
+     "rows": [
+      "SH15"
+     ],
+     "value": 154.73,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 삼성",
+     "rows": [
+      "SH24"
+     ],
+     "value": 37.8,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 SK하이닉스",
+     "rows": [
+      "SH26"
+     ],
+     "value": 28.7,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 마이크론",
+     "rows": [
+      "SH28"
+     ],
+     "value": 20.6,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 기타(내 계산)",
+     "rows": [
+      "SH24",
+      "SH26",
+      "SH28"
+     ],
+     "value": 12.900000000000006,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "3Q26 total",
+     "rows": [
+      "SH22"
+     ],
+     "value": 192.6,
+     "kind": "fact"
+    }
+   ]
+  },
+  "hbm_ko": {
+   "points": [
+    {
+     "label": "SK하이닉스 2025 3Q",
+     "rows": [
+      "SH33"
+     ],
+     "value": 56.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "SK하이닉스 2026 3Q",
+     "rows": [
+      "SH30"
+     ],
+     "value": 44.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "삼성 2025 3Q",
+     "rows": [
+      "SH34"
+     ],
+     "value": 23.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "삼성 2026 3Q",
+     "rows": [
+      "SH31"
+     ],
+     "value": 35.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "마이크론 2026 3Q",
+     "rows": [
+      "SH32"
+     ],
+     "value": 21.0,
+     "kind": "estimate"
+    }
+   ]
+  },
+  "margin_ko": {
+   "points": [
+    {
+     "label": "마이크론 매출총이익률",
+     "rows": [
+      "CO04"
+     ],
+     "value": 87.0,
+     "kind": "fact"
+    },
+    {
+     "label": "CXMT 매출총이익률(계산)",
+     "rows": [
+      "CN01",
+      "CN04"
+     ],
+     "value": 84.74219945446079,
+     "kind": "derived",
+     "formula": "margin_from_cost"
+    },
+    {
+     "label": "SK하이닉스 영업이익률",
+     "rows": [
+      "CO12"
+     ],
+     "value": 80.0,
+     "kind": "fact"
+    },
+    {
+     "label": "삼성 DS 영업이익률(계산)",
+     "rows": [
+      "CO17",
+      "CO16"
+     ],
+     "value": 72.39972807613869,
+     "kind": "derived",
+     "formula": "ratio_pct"
+    },
+    {
+     "label": "BIWIN 매출총이익률",
+     "rows": [
+      "CN30"
+     ],
+     "value": 54.81,
+     "kind": "fact"
+    }
+   ]
+  },
+  "idc_ko": {
+   "points": [
+    {
+     "label": "스마트폰 2026년(2월 전망)",
+     "rows": [
+      "DM11"
+     ],
+     "value": -12.9,
+     "kind": "forecast"
+    },
+    {
+     "label": "스마트폰 2026년(12월 전망)",
+     "rows": [
+      "DM01"
+     ],
+     "value": -14.0,
+     "kind": "forecast"
+    },
+    {
+     "label": "스마트폰 2027년(12월 전망)",
+     "rows": [
+      "DM02"
+     ],
+     "value": -12.6,
+     "kind": "forecast"
+    },
+    {
+     "label": "PC 2026년(2월 전망)",
+     "rows": [
+      "DM12"
+     ],
+     "value": -11.3,
+     "kind": "forecast"
+    },
+    {
+     "label": "PC 2026년(12월 전망)",
+     "rows": [
+      "DM03"
+     ],
+     "value": -13.9,
+     "kind": "forecast"
+    },
+    {
+     "label": "PC 2027년(12월 전망)",
+     "rows": [
+      "DM04"
+     ],
+     "value": -11.2,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "cxmt_ko": {
+   "points": [
+    {
+     "label": "매출 사전 범위",
+     "rows": [
+      "CN13"
+     ],
+     "value": 115.0,
+     "kind": "forecast"
+    },
+    {
+     "label": "매출 실제",
+     "rows": [
+      "CN01"
+     ],
+     "value": 150.31,
+     "kind": "fact"
+    },
+    {
+     "label": "순이익(지배주주) 사전 범위",
+     "rows": [
+      "CN14"
+     ],
+     "value": 53.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "순이익(지배주주) 실제",
+     "rows": [
+      "CN02"
+     ],
+     "value": 77.605,
+     "kind": "fact"
+    }
+   ]
+  },
+  "contract_en": {
+   "points": [
+    {
+     "label": "4Q25 Conventional DRAM",
+     "rows": [
+      "PC01"
+     ],
+     "value": 47.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 Conventional DRAM",
+     "rows": [
+      "PC05"
+     ],
+     "value": 95.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 NAND",
+     "rows": [
+      "PC11"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 Conventional DRAM",
+     "rows": [
+      "PC06"
+     ],
+     "value": 60.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 NAND",
+     "rows": [
+      "PC12"
+     ],
+     "value": 72.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 Conventional DRAM",
+     "rows": [
+      "PC07"
+     ],
+     "value": 15.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 NAND",
+     "rows": [
+      "PC13"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 Conventional DRAM",
+     "rows": [
+      "PC08"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 NAND",
+     "rows": [
+      "PC15"
+     ],
+     "value": 10.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q27 NAND",
+     "rows": [
+      "PC16"
+     ],
+     "value": -2.5,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "revisions_en": {
+   "points": [
+    {
+     "label": "1Q26 DRAM 5 Jan forecast",
+     "rows": [
+      "PC03"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q26 DRAM 2 Feb revision",
+     "rows": [
+      "PC04"
+     ],
+     "value": 92.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q26 DRAM 1 Jun outcome",
+     "rows": [
+      "PC05"
+     ],
+     "value": 95.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 NAND 5 Jan forecast",
+     "rows": [
+      "PC10"
+     ],
+     "value": 35.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q26 NAND 2 Feb revision",
+     "rows": [
+      "PC11"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 NAND 30 Sep forecast",
+     "rows": [
+      "PC14"
+     ],
+     "value": 17.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 NAND 19 Nov revision",
+     "rows": [
+      "PC15"
+     ],
+     "value": 10.5,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "compound_en": {
+   "points": [
+    {
+     "label": "4Q25",
+     "rows": [
+      "PC01"
+     ],
+     "value": 1.475,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "1Q26",
+     "rows": [
+      "PC01",
+      "PC05"
+     ],
+     "value": 2.8836250000000003,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "2Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06"
+     ],
+     "value": 4.628218125,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "3Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06",
+      "PC07"
+     ],
+     "value": 5.345591934375,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    },
+    {
+     "label": "4Q26",
+     "rows": [
+      "PC01",
+      "PC05",
+      "PC06",
+      "PC07",
+      "PC08"
+     ],
+     "value": 6.013790926171875,
+     "kind": "derived",
+     "formula": "cumprod_mid"
+    }
+   ]
+  },
+  "spot_en": {
+   "points": [
+    {
+     "label": "DDR4 1Gx8 3200 average (USD) 2026-12-09",
+     "rows": [
+      "PS01"
+     ],
+     "value": 40.7,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 average (USD) 2026-12-15",
+     "rows": [
+      "PS02"
+     ],
+     "value": 40.14,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 average (USD) 2026-12-16",
+     "rows": [
+      "PS03"
+     ],
+     "value": 39.8,
+     "kind": "fact"
+    },
+    {
+     "label": "DDR4 1Gx8 3200 average (USD) 2026-12-22",
+     "rows": [
+      "PS04"
+     ],
+     "value": 38.56,
+     "kind": "fact"
+    },
+    {
+     "label": "NAND 512Gb TLC wafer (USD) week ending 2026-12-14",
+     "rows": [
+      "PS05"
+     ],
+     "value": 9.375,
+     "kind": "fact"
+    },
+    {
+     "label": "NAND 512Gb TLC wafer (USD) week ending 2026-12-21",
+     "rows": [
+      "PS06"
+     ],
+     "value": 9.236,
+     "kind": "fact"
+    }
+   ]
+  },
+  "share_en": {
+   "points": [
+    {
+     "label": "4Q25 Samsung",
+     "rows": [
+      "SH03"
+     ],
+     "value": 36.0,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 SK hynix",
+     "rows": [
+      "SH05"
+     ],
+     "value": 32.1,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 Micron",
+     "rows": [
+      "SH07"
+     ],
+     "value": 22.4,
+     "kind": "fact"
+    },
+    {
+     "label": "4Q25 Others (my calc.)",
+     "rows": [
+      "SH03",
+      "SH05",
+      "SH07"
+     ],
+     "value": 9.5,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "4Q25 total",
+     "rows": [
+      "SH01"
+     ],
+     "value": 53.58,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 Samsung",
+     "rows": [
+      "SH10"
+     ],
+     "value": 38.5,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 SK hynix",
+     "rows": [
+      "SH12"
+     ],
+     "value": 28.8,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 Micron",
+     "rows": [
+      "SH14"
+     ],
+     "value": 22.4,
+     "kind": "fact"
+    },
+    {
+     "label": "1Q26 Others (my calc.)",
+     "rows": [
+      "SH10",
+      "SH12",
+      "SH14"
+     ],
+     "value": 10.300000000000011,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "1Q26 total",
+     "rows": [
+      "SH08"
+     ],
+     "value": 97.0,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 Samsung",
+     "rows": [
+      "SH17"
+     ],
+     "value": 39.4,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 SK hynix",
+     "rows": [
+      "SH19"
+     ],
+     "value": 24.9,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 Micron",
+     "rows": [
+      "SH21"
+     ],
+     "value": 23.3,
+     "kind": "fact"
+    },
+    {
+     "label": "2Q26 Others (my calc.)",
+     "rows": [
+      "SH17",
+      "SH19",
+      "SH21"
+     ],
+     "value": 12.400000000000006,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "2Q26 total",
+     "rows": [
+      "SH15"
+     ],
+     "value": 154.73,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 Samsung",
+     "rows": [
+      "SH24"
+     ],
+     "value": 37.8,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 SK hynix",
+     "rows": [
+      "SH26"
+     ],
+     "value": 28.7,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 Micron",
+     "rows": [
+      "SH28"
+     ],
+     "value": 20.6,
+     "kind": "fact"
+    },
+    {
+     "label": "3Q26 Others (my calc.)",
+     "rows": [
+      "SH24",
+      "SH26",
+      "SH28"
+     ],
+     "value": 12.900000000000006,
+     "kind": "derived",
+     "formula": "100_minus_sum"
+    },
+    {
+     "label": "3Q26 total",
+     "rows": [
+      "SH22"
+     ],
+     "value": 192.6,
+     "kind": "fact"
+    }
+   ]
+  },
+  "hbm_en": {
+   "points": [
+    {
+     "label": "SK hynix 3Q25",
+     "rows": [
+      "SH33"
+     ],
+     "value": 56.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "SK hynix 3Q26",
+     "rows": [
+      "SH30"
+     ],
+     "value": 44.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "Samsung 3Q25",
+     "rows": [
+      "SH34"
+     ],
+     "value": 23.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "Samsung 3Q26",
+     "rows": [
+      "SH31"
+     ],
+     "value": 35.0,
+     "kind": "estimate"
+    },
+    {
+     "label": "Micron 3Q26",
+     "rows": [
+      "SH32"
+     ],
+     "value": 21.0,
+     "kind": "estimate"
+    }
+   ]
+  },
+  "margin_en": {
+   "points": [
+    {
+     "label": "Micron gross margin",
+     "rows": [
+      "CO04"
+     ],
+     "value": 87.0,
+     "kind": "fact"
+    },
+    {
+     "label": "CXMT gross margin (calc.)",
+     "rows": [
+      "CN01",
+      "CN04"
+     ],
+     "value": 84.74219945446079,
+     "kind": "derived",
+     "formula": "margin_from_cost"
+    },
+    {
+     "label": "SK hynix operating margin",
+     "rows": [
+      "CO12"
+     ],
+     "value": 80.0,
+     "kind": "fact"
+    },
+    {
+     "label": "Samsung DS operating margin (calc.)",
+     "rows": [
+      "CO17",
+      "CO16"
+     ],
+     "value": 72.39972807613869,
+     "kind": "derived",
+     "formula": "ratio_pct"
+    },
+    {
+     "label": "BIWIN gross margin",
+     "rows": [
+      "CN30"
+     ],
+     "value": 54.81,
+     "kind": "fact"
+    }
+   ]
+  },
+  "idc_en": {
+   "points": [
+    {
+     "label": "Smartphones 2026 (Feb forecast)",
+     "rows": [
+      "DM11"
+     ],
+     "value": -12.9,
+     "kind": "forecast"
+    },
+    {
+     "label": "Smartphones 2026 (Dec forecast)",
+     "rows": [
+      "DM01"
+     ],
+     "value": -14.0,
+     "kind": "forecast"
+    },
+    {
+     "label": "Smartphones 2027 (Dec forecast)",
+     "rows": [
+      "DM02"
+     ],
+     "value": -12.6,
+     "kind": "forecast"
+    },
+    {
+     "label": "PCs 2026 (Feb forecast)",
+     "rows": [
+      "DM12"
+     ],
+     "value": -11.3,
+     "kind": "forecast"
+    },
+    {
+     "label": "PCs 2026 (Dec forecast)",
+     "rows": [
+      "DM03"
+     ],
+     "value": -13.9,
+     "kind": "forecast"
+    },
+    {
+     "label": "PCs 2027 (Dec forecast)",
+     "rows": [
+      "DM04"
+     ],
+     "value": -11.2,
+     "kind": "forecast"
+    }
+   ]
+  },
+  "cxmt_en": {
+   "points": [
+    {
+     "label": "Revenue Pre-announced range",
+     "rows": [
+      "CN13"
+     ],
+     "value": 115.0,
+     "kind": "forecast"
+    },
+    {
+     "label": "Revenue Actual",
+     "rows": [
+      "CN01"
+     ],
+     "value": 150.31,
+     "kind": "fact"
+    },
+    {
+     "label": "Net profit (attributable) Pre-announced range",
+     "rows": [
+      "CN14"
+     ],
+     "value": 53.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "Net profit (attributable) Actual",
+     "rows": [
+      "CN02"
+     ],
+     "value": 77.605,
+     "kind": "fact"
+    }
+   ]
+  },
+  "contract_zh": {
+   "points": [
+    {
+     "label": "4Q25 常规 DRAM",
+     "rows": [
+      "PC01"
+     ],
+     "value": 47.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 常规 DRAM",
+     "rows": [
+      "PC05"
+     ],
+     "value": 95.5,
+     "kind": "actual-reported"
+    },
+    {
+     "label": "1Q26 NAND",
+     "rows": [
+      "PC11"
+     ],
+     "value": 57.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 常规 DRAM",
+     "rows": [
+      "PC06"
+     ],
+     "value": 60.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "2Q26 NAND",
+     "rows": [
+      "PC12"
+     ],
+     "value": 72.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 常规 DRAM",
+     "rows": [
+      "PC07"
+     ],
+     "value": 15.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "3Q26 NAND",
+     "rows": [
+      "PC13"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 常规 DRAM",
+     "rows": [
+      "PC08"
+     ],
+     "value": 12.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "4Q26 NAND",
+     "rows": [
+      "PC15"
+     ],
+     "value": 10.5,
+     "kind": "forecast"
+    },
+    {
+     "label": "1Q27 NAND",
+     "rows": [
+      "PC16"
+     ],
+     "value": -2.5,
+     "kind": "forecast"
+    }
+   ]
+  }
+ },
+ "calcs": [
+  {
+   "name": "compound",
+   "rows": [
+    "PC01",
+    "PC05",
+    "PC06",
+    "PC07",
+    "PC08"
+   ],
+   "formula": "cumprod_mid",
+   "value": 6.013790926171875
+  },
+  {
+   "name": "cx_gm",
+   "rows": [
+    "CN01",
+    "CN04"
+   ],
+   "formula": "margin_from_cost",
+   "value": 84.74219945446079
+  },
+  {
+   "name": "cx_lp",
+   "rows": [
+    "CN06",
+    "CN01"
+   ],
+   "formula": "ratio_pct",
+   "value": 52.01982569356664
+  },
+  {
+   "name": "cx_rev_top",
+   "rows": [
+    "CN01",
+    "CN13:hi"
+   ],
+   "formula": "over_pct",
+   "value": 25.25833333333334
+  },
+  {
+   "name": "cx_np_top",
+   "rows": [
+    "CN02",
+    "CN14:hi"
+   ],
+   "formula": "over_pct",
+   "value": 36.14912280701754
+  },
+  {
+   "name": "sec_ds",
+   "rows": [
+    "CO17",
+    "CO16"
+   ],
+   "formula": "ratio_pct",
+   "value": 72.39972807613869
+  },
+  {
+   "name": "dram_growth",
+   "rows": [
+    "SH22",
+    "SH01"
+   ],
+   "formula": "ratio",
+   "value": 3.5946248600223965
+  },
+  {
+   "name": "spot_ddr4",
+   "rows": [
+    "PS04",
+    "PS01"
+   ],
+   "formula": "over_pct",
+   "value": -5.257985257985254
+  },
+  {
+   "name": "mu_guide",
+   "rows": [
+    "CO07",
+    "CO01"
+   ],
+   "formula": "over_pct",
+   "value": 6.901430592674118
+  },
+  {
+   "name": "ls_q",
+   "rows": [
+    "CN23",
+    "CN24"
+   ],
+   "formula": "over_pct",
+   "value": -44.22933730454207
+  },
+  {
+   "name": "sk_hbm",
+   "rows": [
+    "SH30",
+    "SH33"
+   ],
+   "formula": "diff",
+   "value": -12.0
+  },
+  {
+   "name": "sam_hbm",
+   "rows": [
+    "SH31",
+    "SH34"
+   ],
+   "formula": "diff",
+   "value": 12.0
+  },
+  {
+   "name": "idc_phone",
+   "rows": [
+    "DM01",
+    "DM11"
+   ],
+   "formula": "diff",
+   "value": -1.0999999999999996
+  },
+  {
+   "name": "idc_pc",
+   "rows": [
+    "DM03",
+    "DM12"
+   ],
+   "formula": "diff",
+   "value": -2.5999999999999996
+  },
+  {
+   "name": "others_3q26",
+   "rows": [
+    "SH24",
+    "SH26",
+    "SH28"
+   ],
+   "formula": "100_minus_sum",
+   "value": 12.900000000000006
+  }
+ ]
+}

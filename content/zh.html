@@ -1,0 +1,39 @@
+<section class="lead onepage">
+<p class="answer">AI 推高的存储价格正在越过峰值。未来两个季度，最可能的走势是<em>见顶后横盘</em>（个人判断，概率 55%）。</p>
+<ul class="key">
+<li><b>服务器端依然强劲。</b>[[EV15|美光称其 2027 年 HBM 供应已全部售罄]]；SK 海力士称长期协议已覆盖 2027-28 年产能的 [[CO13]]，三季度营业利润率为 [[CO12]]。</li>
+<li><b>消费端已经松动。</b>IDC 预计 2026 年手机出货 [[DM01]]、PC 出货 [[DM03]]，较 2 月预测分别再低 {{calc:idc_phone}} 和 {{calc:idc_pc}} 个百分点。</li>
+<li><b>涨幅明显收窄。</b>常规 DRAM 合约价 1Q26 为 [[PC05]]，4Q26 预测降至 [[PC08]]；NAND 4Q26 预测为 [[PC15]]（此前预测更高），1Q27 首次出现下跌预测 [[PC16]]。12 月 DDR4 现货 12/9 至 12/22 变动 {{calc:spot_ddr4}}%。</li>
+<li><b>中国：CXMT 是最大赢家。</b>2026 年上半年归母净利润 [[CN02]]，据营收与成本计算的毛利率约 {{calc:cx_gm}}%（自行计算）。模组厂承受缓冲：江波龙 3Q 净利润环比 {{calc:ls_q}}%，佰维上半年经营现金流为 [[CN31]]。</li>
+</ul>
+{{chart:contract}}
+<p class="legend-compact"><b>阅读说明。</b>数字旁的小标记（如 PC05·B）是证据行号与来源等级，点击即可打开我实际读过的原文。A=公司披露/官方文件，B=知名研究机构/主流媒体，C=其他。正文数字已四舍五入，悬停或展开表格可见精确值。</p>
+</section>
+<div class="onepage">
+<h2>关键数据</h2>
+<div class="tw"><table class="small"><tbody>
+<tr><td>DRAM 行业营收（TrendForce）</td><td>4Q25 [[SH01]]，3Q26 [[SH22]]</td></tr>
+<tr><td>3Q26 份额</td><td>三星 [[SH24]]，SK 海力士 [[SH26]]，美光 [[SH28]]</td></tr>
+<tr><td>HBM 份额（Counterpoint，3Q26）</td><td>SK 海力士 [[SH30]]，三星 [[SH31]]，美光 [[SH32]]</td></tr>
+<tr><td>美光 2027 财年 Q1</td><td>营收 [[CO01]]；下一季指引 [[CO07]]</td></tr>
+<tr><td>YMTC 2Q26 NAND 出货份额</td><td>两篇报道不一致：[[CN17]] 与 [[CN18]]（均引用 Counterpoint）</td></tr>
+<tr><td>12 月现货</td><td>DDR4 [[PS04]]（12/22）；DDR5 2Gx8 自 12 月初至 12/22 变动 [[PS08]]</td></tr>
+</tbody></table></div>
+<h2>买方怎么做（个人判断）</h2>
+<ul>
+<li><b>A 见顶后横盘（55%）：</b>DRAM 签 6 至 12 个月合约并设价格上下限；NAND 改为按季重谈；安全库存维持现状、削减消费级；启动第二供应商认证。</li>
+<li><b>B 再度趋紧（20%）：</b>用长期协议锁定 2027 年用量（对方要求预付时先核查其信用）；加大安全库存；优先锁定已认证的备选供应商。</li>
+<li><b>C 需求骤降（25%）：</b>避免固定价长约，改用指数挂钩、按季重置；不预付；去库存；争取价格保护和退货条款。</li>
+</ul>
+<h2>五个可被证伪的预测（见 data/predictions.csv）</h2>
+<ol>
+<li>TrendForce 公布的 1Q27 常规 DRAM 合约价环比为正：90%（2027-04-30 前核对）。</li>
+<li>TrendForce 公布的 1Q27 NAND 合约价环比下跌：75%。</li>
+<li>2027-03-31 DDR5 16Gb 现货均价低于 [[PS07]]：65%。</li>
+<li>美光下一季营收不低于指引中值 [[CO07]]：80%。</li>
+<li>2027-06-30 前 CXMT 被列入美国商务部实体清单：12%。</li>
+</ol>
+<h2>未能核实（已剔除）</h2>
+<p class="gap">2Q26、3Q26 合约价的确认结果；TrendForce 1Q27 DRAM 的具体涨幅（付费报告）；CXMT 月产能，以及它是否在实体清单上（只确认了国防部 1260H 清单：[[EV02|2026-06-08]]）；Copilot+ PC 的 16GB 内存门槛（微软页面未写）；手机平均 DRAM 容量与 AI 眼镜的内存规格；深圳华强北 12 月的实际报价（请用<a href="field-check.html">现场核查表</a>采集）。</p>
+<p class="sub">完整版见<a href="en.html">英文</a>与<a href="index.html">韩文</a>。全部数据与校验脚本在 data/ 与 validate.py。</p>
+</div>

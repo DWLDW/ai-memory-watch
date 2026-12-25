@@ -1,0 +1,129 @@
+<section class="lead">
+<p class="answer">The AI-driven surge in memory prices is passing its peak. For the next two quarters, a <em>plateau after the peak</em> is the most likely path (my call, 55% probability).</p>
+<ul class="key">
+<li><b>The server end is still strong.</b> [[EV15|Micron says its 2027 HBM supply is sold out]]. SK hynix says long-term agreements already cover [[CO13]] of its 2027-28 capacity, and its third-quarter operating margin was [[CO12]].</li>
+<li><b>The consumer end is already wobbling.</b> IDC expects 2026 smartphone shipments to change by [[DM01]] and PC shipments by [[DM03]], worse than its February forecasts by {{calc:idc_phone}} and {{calc:idc_pc}} percentage points.</li>
+<li><b>Price increases have slowed sharply.</b> Conventional DRAM contract prices came in at [[PC05]] in 1Q26, but the 4Q26 forecast is [[PC08]]. NAND's 4Q26 forecast was cut to [[PC15]], and 1Q27 is the first forecast decline at [[PC16]]. DDR4 spot moved {{calc:spot_ddr4}}% between 9 and 22 December.</li>
+<li><b>In China, CXMT is the biggest winner.</b> Its first-half 2026 net profit was [[CN02]], and I calculate a gross margin of {{calc:cx_gm}}%. Module makers absorb the shock: Longsys's third-quarter net profit was {{calc:ls_q}}% against the second quarter, and BIWIN's first-half operating cash flow was [[CN31]].</li>
+</ul>
+{{chart:contract}}
+<p class="legend-compact"><b>How to read this.</b> The small marker beside a number (for example PC05&middot;B) is its evidence row and source grade; click it to open the page I actually read. Grade A is a company filing or official document, B a named research firm or major press, C anything else. The text comes in three kinds: <b>fact</b> (stated by the source), <b>estimate</b> (a firm's estimate or forecast, grey rule on the left) and <b>my view</b> (my interpretation and arithmetic, red rule and red underline). Prose numbers are rounded; hover over a number, or open the table, for the exact value.</p>
+</section>
+
+<h2 id="s1">1. The chain, link by link: from AI technology to price</h2>
+<p>The question is whether this holds: AI technology changes, product specifications change, memory demand follows, and supply and price respond. I checked each link.</p>
+<div class="tw"><table class="chain"><thead><tr><th>Link</th><th>Evidence</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>AI accelerator spec</td><td>NVIDIA's Rubin carries up to [[DM20]] of HBM4 per GPU with up to [[DM21]] of bandwidth. Blackwell had [[DM22]].</td><td>Holds</td></tr>
+<tr><td>Spec to wafer use</td><td>Micron says HBM needs more wafers than standard DRAM for the same bit output. Its trade ratio rises from [[DM23]] for HBM3E to [[DM24]] for HBM4E and [[DM25]] for HBM5. A company estimate.</td><td>Holds</td></tr>
+<tr><td>Server demand to shortage</td><td>[[EV09|TrendForce expects server DRAM to stay undersupplied in 4Q26]]. [[EV19|Micron expects server units to grow in the high teens in both 2026 and 2027]].</td><td>Holds</td></tr>
+<tr><td>Shortage to supplier profit</td><td>SK hynix earned [[CO11]] in operating profit in 3Q26; Micron's fiscal 1Q27 revenue was [[CO01]]. Samsung's chip division made [[CO17]] while its device division posted [[CO18]].</td><td>Holds</td></tr>
+<tr><td>Cost to consumer price</td><td>Apple reportedly raised iPad and MacBook prices by [[DM19]]. IDC sees the 2026 smartphone average selling price at [[DM05]].</td><td>Passed on</td></tr>
+<tr><td>Consumer price to consumer demand</td><td>[[EV10|TrendForce says PC and phone customers are reaching their affordability limit]]. Notebook shipments were [[DM18]] in 3Q26. [[EV14|SanDisk's CEO said consumer demand has been slightly weaker than expected over the past two to three months]].</td><td>Pushback begins</td></tr>
+<tr><td>Weaker demand to conventional DRAM price</td><td>Contract prices still rise, but by less, and spot has already fallen (section 2). [[EV21|TrendForce notes a slight slowdown in DRAM procurement momentum since early 4Q26]].</td><td>Not yet confirmed</td></tr>
+<tr><td>Durability of AI demand</td><td>Even CXMT's half-year report [[EV23|says continued large price rises are not sustainable]]. Micron projects an HBM market of [[CO09]] in 2027, which is a company forecast.</td><td>Biggest uncertainty</td></tr>
+</tbody></table></div>
+<p class="inf"><span class="tag">MY VIEW</span>The chain is firmest at the server front end and meets pushback at the consumer back end. Whether that pushback reaches conventional DRAM prices is the question for the next two quarters. So far the only sign that it has is falling spot prices.</p>
+
+<h2 id="s2">2. Prices: contract still rising, spot falling</h2>
+<h3>Contract prices</h3>
+<p>TrendForce's conventional DRAM contract prices were reported at [[PC01]] in 4Q25 and [[PC05]] in 1Q26. After that there are only forecasts: [[PC06]] for 2Q26, [[PC07]] for 3Q26 and [[PC08]] for 4Q26. I did not find confirmed outcomes after 1Q26 in the pages I opened (see the chart at the top).</p>
+<p>The forecasts were far off, and always in the same direction: too low. For 1Q26 TrendForce began at [[PC03]] in January, raised it to [[PC04]] in February, and the reported outcome was [[PC05]]. NAND in 4Q26 went the other way, from [[PC14]] in September down to [[PC15]] in November.</p>
+{{chart:revisions}}
+<p class="inf"><span class="tag">MY VIEW</span>Multiplying each quarter's midpoint from a 3Q25 base gives roughly {{calc:compound}} times by 4Q26. It mixes forecasts with outcomes and is not an official index; it is only a way for a buyer to gauge how much more is being paid than a year ago.</p>
+{{chart:compound}}
+<h3>Spot prices</h3>
+<p>TrendForce's December spot reports are all weak. DDR4 1Gx8 3200 fell from [[PS01]] on 9 December to [[PS04]] on 22 December. DDR5 2Gx8 moved [[PS08]] between early December and the 22nd. The DDR5 16Gb average on 24 December was [[PS07]]. The 512Gb TLC NAND wafer averaged [[PS06]] in the week to 21 December, far below the [[PS10]] it once reached.</p>
+{{chart:spot}}
+<p class="gap"><span class="tag">CAUTION</span>Contract prices are quarterly and spot prices weekly, so the figures above are not like for like. The DDR5 16Gb number comes from a live page that prints no currency, and it will change each time it is read.</p>
+<p class="inf"><span class="tag">MY VIEW</span>I do not know whether spot leading contract will hold this time. It did for NAND: spot fell [[PS09]] in November, and TrendForce then cut its 4Q26 contract forecast. DRAM may now be at that stage, which is the basis for prediction 3.</p>
+
+<h2 id="s3">3. Suppliers and HBM</h2>
+<p>By TrendForce's tally, DRAM industry revenue grew from [[SH01]] in 4Q25 to [[SH22]] in 3Q26, a factor of {{calc:dram_growth}}. In 3Q26 the shares were Samsung [[SH24]], SK hynix [[SH26]] and Micron [[SH28]], leaving {{calc:others_3q26}}% for CXMT and others.</p>
+{{chart:share}}
+<p class="est"><span class="tag">ESTIMATE</span>HBM ranks differently. Counterpoint puts 3Q26 HBM revenue share at SK hynix [[SH30]], Samsung [[SH31]] and Micron [[SH32]]. Compared with a year earlier, SK hynix is down {{calc:sk_hbm}} points and Samsung is up {{calc:sam_hbm}}.</p>
+{{chart:hbm}}
+<p>The generation switch is under way. SK hynix expects HBM4 to pass HBM3E in both shipments and revenue in 4Q ([[EV16|company statement]]). Micron says its 2027 HBM supply is sold out ([[EV15|company statement]]).</p>
+<p class="gap"><span class="tag">SOURCES DISAGREE</span>Share figures differ by firm and period. For 2025, the Omdia full-year figures quoted in CXMT's filing and TrendForce's 4Q25 figures disagree even on the ranking. Period and method differ, so I do not call either one wrong. Omdia's full year: Samsung [[SH35]], SK hynix [[SH36]], Micron [[SH37]]. TrendForce's 4Q25: Samsung [[SH03]], SK hynix [[SH05]].</p>
+
+<h3>Who keeps the profit</h3>
+<p>By margin, the value sits with the wafer makers. Micron's gross margin is [[CO04]] and SK hynix's operating margin is [[CO12]]. Samsung's chip division earned [[CO17]] on revenue of [[CO16]], an operating margin of about {{calc:sec_ds}}%. The module maker BIWIN has a gross margin of [[CN30]].</p>
+{{chart:margin}}
+<p class="gap"><span class="tag">CAUTION</span>Gross and operating margins are different measures, and accounting differs by company. The chart shows only the direction: wafer makers earn far more.</p>
+
+<h2 id="s4">4. Why conventional DRAM is squeezed, and the shock on the consumer side</h2>
+<p>HBM eats wafers. Micron says HBM bit shipments will grow much faster than conventional DRAM bits, so HBM remains [[EV18|a headwind to DRAM bit supply growth in 2027 and 2028]]. Mobile is hit more directly. Counterpoint expects mobile LPDDR4/5 prices in 2Q26 to reach [[DM14]] their 4Q25 level, with the squeeze lasting into 2H27, and LPDDR4 supply at [[DM15]] in 2026. The fixed contract price of a 64GB server RDIMM rose from [[DM16]] in 4Q25 to [[DM17]] in 1Q26.</p>
+<p>The result is a lower outlook for consumer devices.</p>
+{{chart:idc}}
+<p class="est"><span class="tag">ESTIMATE</span>IDC's December forecast has smartphone shipments changing by [[DM01]] in 2026 and [[DM02]] in 2027, and PC shipments by [[DM03]] in 2026 and [[DM04]] in 2027. It sees the 2027 smartphone average price at [[DM06]]. IDC does not expect prices to stabilise before the second half of 2028, and it forecasts memory price changes of [[DM10]] in 4Q26. Counterpoint has 2026 smartphone shipments changing by [[DM13]]. For 2026 the two firms are nearly identical.</p>
+
+<h2 id="s5">5. China and the Shenzhen view</h2>
+<h3>CXMT: the biggest winner of the price rise, and the holder of the regulatory risk</h3>
+<p>In its half-year report CXMT disclosed first-half 2026 revenue of [[CN01]] (against [[CN03]] a year earlier) and attributable net profit of [[CN02]]. By product line, LPDDR brought in [[CN06]] and DDR [[CN05]], so LPDDR is about {{calc:cx_lp}}% of revenue. From revenue and cost of revenue ([[CN04]]) I calculate a gross margin of about {{calc:cx_gm}}%.</p>
+<p>The range reported at the IPO review stage was [[CN13]] for revenue and [[CN14]] for net profit. Actual revenue came in {{calc:cx_rev_top}}% above the top of that range, and net profit {{calc:cx_np_top}}% above.</p>
+{{chart:cxmt}}
+<p class="inf"><span class="tag">MY VIEW</span>It is probably no accident that CXMT leans toward LPDDR, the segment squeezed hardest (see the LPDDR4 supply cut above). But I could not confirm CXMT's wafer capacity or its HBM trial yield in a primary source I opened (section 10).</p>
+<p class="est"><span class="tag">ESTIMATE</span>On Omdia's basis, CXMT's share rose from [[CN16]] in 2Q25 to [[CN15]] in 4Q25. Customers that each account for more than 10% of revenue together take [[CN07]] of it, which shows how concentrated this profit is. The filing's own risk language: [[EV23|price rises are not sustainable, and AI demand and rivals' capacity could flip the balance]].</p>
+
+<h3>YMTC: same quarter, different numbers</h3>
+<p>YMTC's 2Q26 NAND shipment share is [[CN17]] in one article and [[CN18]] in another, both citing Counterpoint. Neither explains the gap. Its revenue share was [[CN19]] in 1Q26. Capacity is about [[CN20]] across fabs 1 and 2, and fab 3 is planned with at least [[CN21]] domestic tools. That fits the idea that export controls accelerated localisation, but it does not prove it.</p>
+<p class="inf"><span class="tag">MY VIEW</span>NAND is turning before DRAM. Chinese cloud providers' cuts to 2027 enterprise SSD orders ([[EV20|TrendForce]]) and YMTC's expansion point the same way. NAND buyers will probably regain bargaining power a quarter before DRAM buyers do.</p>
+
+<h3>Module makers: shock absorber and early signal</h3>
+<p>Longsys's 3Q revenue was [[CN22]] and net profit [[CN23]], below the [[CN24]] of 2Q. The company says price rises narrowed and their contribution to profit slowed markedly. For the first nine months, net profit was [[CN26]] on revenue of [[CN25]]. BIWIN's first-half revenue was [[CN27]] and net profit [[CN28]], with storage for AI edge devices (AI glasses, smartwatches and the like) at [[CN29]]. Operating cash flow over the same period was [[CN31]].</p>
+<p class="inf"><span class="tag">MY VIEW</span>When prices rise, module makers build inventory and book the profit while the cash goes out first. When the pace of increase turns, profit drops first, as Longsys already shows. So their quarterly results can be read as an early signal for DRAM and NAND direction. The Shenzhen market reacts first for the same reason. One April report says Shenzhen module prices fell by as much as 30% within days ([[EV17|second-hand report, grade C]]). This project's field-check form is a tool for measuring that market directly.</p>
+<p><a href="field-check.html"><b>Shenzhen market field-check form (printable)</b></a></p>
+
+<h2 id="s6">6. How device specs are changing</h2>
+<ul>
+<li><b>AI PCs.</b> Microsoft documents the Copilot+ PC NPU bar as [[EV13|over 40 TOPS]]. The widely quoted floor of 16GB RAM and 256GB storage was not confirmed on Microsoft's pages. Meanwhile, [[EV07|some PC makers are considering lower-spec memory and more private-label models for 2027]].</li>
+<li><b>Smartphones.</b> IDC's example: [[EV12|a phone that shipped with 12GB/256GB a year ago may now debut with 8GB/128GB at the same price]]. Counterpoint says [[EV11|makers are cutting DRAM content or swapping TLC for cheaper QLC]]. I could not confirm an average DRAM figure in GB.</li>
+<li><b>AI glasses.</b> I could not confirm memory specs (RAM, storage). The only thing I verified is BIWIN's storage revenue from AI edge devices, [[CN29]].</li>
+<li><b>Robots.</b> Micron expects future high-performance humanoids to use [[DM26]] of DRAM. Today's service robots have [[DM27]]. A mainstream 2027 humanoid design is described with up to [[DM28]] of LPDDR5X. The first figure is a company projection, the second a design report.</li>
+</ul>
+<p class="inf"><span class="tag">MY VIEW</span>Within a single device, AI features push RAM up while price pushes specs down. In 2026-27 there is more evidence (falling shipments, lower specs) that price is winning.</p>
+
+<h2 id="s7">7. Export controls and policy events</h2>
+<ul>
+<li>[[EV01|2024-12-02: US BIS announces controls on 24 types of equipment, 3 software tools and HBM, with 140 additions to its Entity List]].</li>
+<li>[[EV02|2026-06-08: the US Department of Defense adds CXMT's subsidiary to its 1260H list of Chinese military companies]]. CXMT says it will not materially affect operations. This is not the Commerce Department's Entity List.</li>
+<li>[[EV03|2026-07-16: two US House members ask the Commerce Secretary to tighten rules on YMTC, speed up a review of CXMT, and bar US purchases of Chinese DRAM and HBM]]. A request, not a rule.</li>
+<li>[[EV04|2026-08: reports that Apple wants CXMT and YMTC memory in products sold outside the US, and senators demand a pledge against it]].</li>
+</ul>
+<p class="inf"><span class="tag">MY VIEW</span>Whether Chinese DRAM enters Western supply chains is a tug of war between regulatory risk and shortage. Buyers are considering it because volume is missing, not because it is cheap, and it should not enter qualification without legal review.</p>
+
+<h2 id="s8">8. Scenarios for the next two quarters (1Q27 and 2Q27) and buyer actions</h2>
+<p>TrendForce's 1Q27 summary says contract momentum is slowing: [[EV05|PC, server and graphics DRAM up slightly, mobile DRAM up more, consumer DRAM flat, and NAND down in most categories with enterprise SSD flat]]. The figures sit in a paywalled report that I did not see. Its longer view is [[EV06|in the base case, price increases narrow through 2027 and prices fall from 1Q28; in the bear case, declines start in 4Q27]]. SK hynix, for its part, [[EV22|expects demand to exceed supply through 2030]]. That is a supplier's view, and I discount it.</p>
+<div class="tw"><table class="scen"><thead><tr><th>Scenario</th><th>What it looks like (probability is my judgement)</th><th>Triggers and leading indicators</th><th>Buyer actions</th></tr></thead><tbody>
+<tr><td>A. Plateau after the peak<br><small>55%</small></td><td>DRAM contract prices rise slightly in 1Q27 and are near flat in 2Q27. NAND is at [[PC16]] in 1Q27 and falls further in 2Q27. Spot stays below contract.</td><td>US cloud spending continues while consumer weakness persists. Watch the gap between spot and contract for DDR5 and DDR4, NAND wafer spot, PC makers' inventory weeks, and module makers' quarterly profit.</td><td>DRAM: 6- to 12-month contracts with a price band (cap and floor). NAND: short contracts renegotiated quarterly. Hold safety stock at current levels but cut it for consumer parts. Start qualifying a second source.</td></tr>
+<tr><td>B. Re-tightening<br><small>20%</small></td><td>Spot returns above the December level and suppliers try another increase in 2Q27. Server and HBM absorb more wafers, squeezing consumer supply further.</td><td>HBM4 yield or capacity delays, higher AI capex, three straight weeks of rising spot, upward TrendForce revisions.</td><td>Secure 2027 volume under long-term agreements (check the counterparty's credit if prepayment is requested). Build safety stock. Lock volume at already-qualified alternative suppliers first.</td></tr>
+<tr><td>C. Demand air pocket and fast correction<br><small>25%</small></td><td>Consumer weakness and Chinese cloud order cuts spread to DRAM, and PC and phone makers with piling inventory cut purchases. Spot falls faster; contract prices are flat or down in 2Q27.</td><td>TrendForce mentions slower server buying, OEM inventory weeks rise, SanDisk-style demand warnings appear, and module-maker margins fall sharply.</td><td>Avoid fixed-price long contracts; use index-linked terms with quarterly resets. No prepayment. Run stock down. Negotiate price protection and return terms.</td></tr>
+</tbody></table></div>
+<p class="gap"><span class="tag">CAUTION</span>The probabilities and the buyer actions are my judgement, not calculated from the data. The probabilities sum to 100%.</p>
+
+<h2 id="s9">9. Five predictions that can be proved wrong</h2>
+<p>These five are written down on 2026-12-25. When each falls due, the outcome goes into this table, and a miss will be recorded as a miss. File: <a href="data/predictions.csv">data/predictions.csv</a>.</p>
+{{table:predictions}}
+
+<h2 id="s10">10. What I could not verify</h2>
+<p class="gap">I put accuracy ahead of coverage. These items appeared in search results or are often quoted, but I could not open a source and confirm the number, so they are left out.</p>
+<ul>
+<li>The <b>confirmed outcomes</b> of 2Q26 and 3Q26 conventional DRAM contract prices (only forecasts verified).</li>
+<li>The <b>exact figures</b> in TrendForce's 1Q27 DRAM contract forecast (paywalled). Figures such as "3-8%" from secondary outlets were not used.</li>
+<li>HBM share for <b>1Q26 and 2Q26</b> (outlets disagree, so only 3Q26 is used).</li>
+<li>CXMT's <b>monthly wafer capacity</b> and HBM3 trial yield, and whether CXMT is on the <b>BIS Entity List</b> (I confirmed only the Defense Department's 1260H list).</li>
+<li>The Copilot+ PC <b>16GB RAM and 256GB storage floor</b> (not on the Microsoft pages I opened).</li>
+<li>The <b>average DRAM content of smartphones</b> in GB, and the <b>RAM and storage of AI glasses</b>.</li>
+<li>Secondary reports that NVIDIA later lowered Rubin's bandwidth (the official page says up to [[DM21]]).</li>
+<li>Longsys's inventory and cash flow, Counterpoint's 2027 smartphone forecast, and other figures that appeared only in search summaries.</li>
+<li><b>Actual December quotes in Huaqiangbei.</b> There was no direct source, so the field-check form is designed to collect them.</li>
+<li>Samsung's own press-release page did not load, so I used a press report (rows CO14 to CO18, grade B).</li>
+</ul>
+
+<h2 id="s11">Appendix A. Method</h2>
+<p>Every number is a row in <code>data/*.csv</code> with a value, unit, period, source name, URL, publication date, access date and grade. The access date is 2026-12-25. The site is built from the CSV by <code>python build.py</code>, and <code>python validate.py</code> finds numbers without a source, malformed URLs, inconsistent dates, and chart values that differ from the CSV. My own calculations (underlined) are recomputed by the validator. This project was built by directing AI coding agents.</p>
+{{table:grades}}
+<h3>Sources that disagree</h3>
+{{table:conflicts}}
+<h2 id="s12">Appendix B. Data table</h2>
+<p>The table below is the whole CSV, with URLs printed in full so the sources survive printing. It is collapsed on screen and expands when printed.</p>
+{{table:all}}
